@@ -40,7 +40,7 @@ MINDSET    : Learn by building. Improve by shipping.
 MISSION    : Turn useful ideas into real, working projects.
 ```
 
-I'm a student passionate about technology, AI/ML, and software development. I enjoy vibe-coding ideas into real projects, exploring automation, and learning by building. I'm not here pretending to know everything — I'm here to keep improving and make things that are genuinely useful.
+I'm a student passionate about technology, AI/ML, and software development. I enjoy turning ideas into real projects with Agentic Coding, exploring automation, and learning by building. I'm not here pretending to know everything — I'm here to keep improving and make things that are genuinely useful.
 
 > **Current rule:** less pretending, more building.
 
@@ -50,11 +50,31 @@ I'm a student passionate about technology, AI/ML, and software development. I en
 
 **LANGUAGES & CORE**
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,html,css&theme=dark" alt="Python, JavaScript, TypeScript, HTML and CSS" />
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="44" alt="Python" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="44" alt="JavaScript" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" height="44" alt="TypeScript" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" height="44" alt="HTML5" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" height="44" alt="CSS3" />
+</p>
 
 **TOOLS & PLATFORMS**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,supabase&theme=dark" alt="Git, GitHub, VS Code, Vercel and Supabase" />
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="44" alt="Git" />&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/ffffff" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/github/111111" />
+    <img src="https://cdn.simpleicons.org/github/111111" height="44" alt="GitHub" />
+  </picture>&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" height="44" alt="VS Code" />&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/vercel/ffffff" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/vercel/111111" />
+    <img src="https://cdn.simpleicons.org/vercel/111111" height="44" alt="Vercel" />
+  </picture>&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" height="44" alt="Supabase" />
+</p>
 
 **CREATIVE TOOLS**
 
