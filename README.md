@@ -25,16 +25,15 @@ I'm a student from Nepal passionate about technology, AI/ML, and software develo
 
 ---
 
-### Stack & Tools
+### Skills
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css&theme=dark" alt="Python, JavaScript, TypeScript, HTML, CSS" />
+  <img src="https://img.shields.io/badge/Python-18181b?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Agentic%20Coding-18181b?style=for-the-badge&logo=probot&logoColor=white" alt="Agentic Coding" />
+  <img src="https://img.shields.io/badge/Supabase-18181b?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Vercel-18181b?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Canva-18181b?style=for-the-badge&logo=canva&logoColor=white" alt="Canva" />
 </p>
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,supabase&theme=dark" alt="Git, GitHub, VS Code, Vercel, Supabase" />
-</p>
-
-Also using **Canva** for design and visual assets.
 
 ---
 
