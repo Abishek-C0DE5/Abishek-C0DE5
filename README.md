@@ -38,57 +38,11 @@ I'm a student from Nepal passionate about technology, AI/ML, and software develo
 <br/>
 
 <div align="center">
-
-<table>
-  <tr>
-    <td align="center" width="140">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/python/ffffff" />
-        <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/python/18181b" />
-        <img src="https://cdn.simpleicons.org/python/ffffff" width="52" height="52" alt="Python" />
-      </picture>
-      <br/><br/>
-      <b>Python</b>
-    </td>
-    <td align="center" width="140">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/probot/ffffff" />
-        <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/probot/18181b" />
-        <img src="https://cdn.simpleicons.org/probot/ffffff" width="52" height="52" alt="Agentic Coding" />
-      </picture>
-      <br/><br/>
-      <b>Agentic Coding</b>
-    </td>
-    <td align="center" width="140">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/supabase/ffffff" />
-        <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/supabase/18181b" />
-        <img src="https://cdn.simpleicons.org/supabase/ffffff" width="52" height="52" alt="Supabase" />
-      </picture>
-      <br/><br/>
-      <b>Supabase</b>
-    </td>
-    <td align="center" width="140">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/vercel/ffffff" />
-        <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/vercel/18181b" />
-        <img src="https://cdn.simpleicons.org/vercel/ffffff" width="52" height="52" alt="Vercel" />
-      </picture>
-      <br/><br/>
-      <b>Vercel</b>
-    </td>
-    <td align="center" width="140">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/canva/ffffff" />
-        <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/canva/18181b" />
-        <img src="https://cdn.simpleicons.org/canva/ffffff" width="52" height="52" alt="Canva" />
-      </picture>
-      <br/><br/>
-      <b>Canva</b>
-    </td>
-  </tr>
-</table>
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skills-light.svg" />
+    <img src="./assets/skills-dark.svg" alt="Python, Agentic Coding, Supabase, Vercel, Canva" width="760" />
+  </picture>
 </div>
 
 <br/>
