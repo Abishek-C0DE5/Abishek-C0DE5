@@ -22,7 +22,11 @@
 
 <img src="./assets/about-aura.svg" alt="About Abishek Shrestha" width="100%" />
 
-<img src="./assets/divider-aura.svg" alt="Aura wave divider" width="100%" />
+<br/>
+
+<img src="./assets/yingyang-aura.svg" alt="Revolving Yin-Yang black and white aura box grid" width="100%" />
+
+<br/>
 
 <img src="./assets/skills-aura.svg" alt="Skills: Python, Agentic Coding, Supabase, Vercel, Canva" width="100%" />
 
