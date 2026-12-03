@@ -1,67 +1,39 @@
 <div align="center">
 
-# Abishek Shrestha
+<img src="./assets/prail-aura.jpg" alt="Abishek Shrestha — Black and White Aura" width="100%" />
 
-<sub>STUDENT &nbsp;·&nbsp; NEPAL</sub>
+<img src="./assets/divider-aura.svg" alt="Aura divider" width="100%" />
 
-<br/>
+<img src="./assets/hero-aura.svg" alt="Abishek Shrestha — Student, Nepal, Builder" width="100%" />
 
-*Exploring AI/ML, automation, and software development — learning by building real projects.*
+<p>
+  <a href="https://github.com/Abishek-C0DE5">
+    <img src="https://img.shields.io/badge/GITHUB-Abishek--C0DE5-050505?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub" />
+  </a>
+  <a href="https://mastodon.social/@stha">
+    <img src="https://img.shields.io/badge/MASTODON-@stha-050505?style=for-the-badge&logo=mastodon&logoColor=ffffff" alt="Mastodon" />
+  </a>
+  <a href="mailto:kenjistha@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-kenjistha@gmail.com-050505?style=for-the-badge&logo=gmail&logoColor=ffffff" alt="Email" />
+  </a>
+</p>
 
-<br/>
+<img src="./assets/divider-aura.svg" alt="Aura divider" width="100%" />
 
-[GitHub](https://github.com/Abishek-C0DE5) &nbsp;&nbsp;·&nbsp;&nbsp; [Mastodon](https://mastodon.social/@stha) &nbsp;&nbsp;·&nbsp;&nbsp; [Email](mailto:kenjistha@gmail.com)
-
-</div>
-
-<br/>
-
----
-
-<br/>
-
-## About
-
-I'm a student from Nepal passionate about technology, AI/ML, and software development. I enjoy vibe-coding ideas into working projects, exploring automation, and improving through hands-on building.
-
-- **Focus** — AI/ML, Python, automation, and web development
-- **Approach** — Learn by building, keep things practical, and ship consistently
+<img src="./assets/about-aura.svg" alt="About Abishek Shrestha" width="100%" />
 
 <br/>
 
----
+<img src="./assets/skills-aura.svg" alt="Skills: Python, Agentic Coding, Supabase, Vercel, Canva" width="100%" />
 
-<br/>
+<img src="./assets/divider-aura.svg" alt="Aura divider" width="100%" />
 
-## Skills
+<p>
+  <img height="170" src="https://github-readme-stats.shion.dev/api?username=Abishek-C0DE5&show_icons=true&border_color=3f3f46&border_radius=12&bg_color=050505&title_color=ffffff&text_color=d4d4d8&icon_color=ffffff&ring_color=ffffff&include_all_commits=true" alt="GitHub stats" />
+  <img height="170" src="https://streak-stats.demolab.com?user=Abishek-C0DE5&background=050505&border=3F3F46&stroke=27272A&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=D4D4D8&sideLabels=D4D4D8&dates=71717A&border_radius=12" alt="GitHub streak" />
+  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Abishek-C0DE5&layout=compact&border_color=3f3f46&border_radius=12&bg_color=050505&title_color=ffffff&text_color=d4d4d8&langs_count=6" alt="Top languages" />
+</p>
 
-<br/>
+<img src="./assets/footer-aura.svg" alt="Less pretending, more building" width="100%" />
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/skills-light.svg" />
-    <img src="./assets/skills-dark.svg" alt="Python, Agentic Coding, Supabase, Vercel, Canva" width="760" />
-  </picture>
-</div>
-
-<br/>
-
----
-
-<br/>
-
-## GitHub
-
-<div align="center">
-  <img height="170" src="https://github-readme-stats.shion.dev/api?username=Abishek-C0DE5&show_icons=true&hide_border=true&bg_color=00000000&title_color=9ca3af&text_color=9ca3af&icon_color=9ca3af&ring_color=9ca3af&include_all_commits=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Abishek-C0DE5&layout=compact&hide_border=true&bg_color=00000000&title_color=9ca3af&text_color=9ca3af&langs_count=6" alt="Top languages" />
-</div>
-
-<br/>
-
----
-
-<div align="center">
-  <sub>LESS PRETENDING &nbsp;·&nbsp; MORE BUILDING</sub>
 </div>
