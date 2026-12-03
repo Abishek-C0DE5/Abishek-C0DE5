@@ -1,23 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="72" viewBox="0 0 840 72" fill="none">
   <defs>
+    <clipPath id="footClip">
+      <rect x="1" y="1" width="838" height="70" rx="14" />
+    </clipPath>
     <radialGradient id="footAura" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.18" />
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.1" />
       <stop offset="100%" stop-color="#050505" stop-opacity="0" />
     </radialGradient>
+    <linearGradient id="footWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
     <linearGradient id="footBorder" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0.05" />
-      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.3" />
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0.05" />
     </linearGradient>
-    <filter id="footGlow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="3" result="b" />
-      <feMerge>
-        <feMergeNode in="b" />
-        <feMergeNode in="SourceGraphic" />
-      </feMerge>
-    </filter>
   </defs>
   <style>
+    @keyframes footDrift {
+      0%, 100% { transform: translateX(-18px); }
+      50% { transform: translateX(18px); }
+    }
+    .f-wave { animation: footDrift 8s ease-in-out infinite; }
     .foot-text {
       font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
       font-size: 13px;
@@ -28,6 +34,9 @@
     }
   </style>
   <rect x="1" y="1" width="838" height="70" rx="14" fill="#050505" stroke="url(#footBorder)" stroke-width="1" />
-  <ellipse cx="420" cy="36" rx="280" ry="30" fill="url(#footAura)" />
-  <text x="420" y="41" class="foot-text" filter="url(#footGlow)">LESS PRETENDING  ·  MORE BUILDING</text>
+  <g clip-path="url(#footClip)">
+    <ellipse cx="420" cy="36" rx="280" ry="30" fill="url(#footAura)" />
+    <path class="f-wave" d="M-40,56 C160,12 320,68 480,26 C640,-10 760,56 900,24 L900,80 L-40,80 Z" fill="url(#footWave)" />
+  </g>
+  <text x="420" y="41" class="foot-text">LESS PRETENDING  ·  MORE BUILDING</text>
 </svg>

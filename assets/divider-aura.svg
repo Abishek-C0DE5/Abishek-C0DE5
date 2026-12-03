@@ -1,30 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="28" viewBox="0 0 840 28" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="44" viewBox="0 0 840 44" fill="none">
   <defs>
-    <linearGradient id="beam" x1="0%" y1="50%" x2="100%" y2="50%">
+    <linearGradient id="auraFlowA" x1="0%" y1="50%" x2="100%" y2="50%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
-      <stop offset="25%" stop-color="#ffffff" stop-opacity="0.25" />
-      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.95" />
-      <stop offset="75%" stop-color="#ffffff" stop-opacity="0.25" />
+      <stop offset="25%" stop-color="#ffffff" stop-opacity="0.22" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.65" />
+      <stop offset="75%" stop-color="#ffffff" stop-opacity="0.22" />
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
     </linearGradient>
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="2.5" result="b" />
-      <feMerge>
-        <feMergeNode in="b" />
-        <feMergeNode in="SourceGraphic" />
-      </feMerge>
-    </filter>
+    <linearGradient id="auraFlowB" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#a1a1aa" stop-opacity="0" />
+      <stop offset="35%" stop-color="#e4e4e7" stop-opacity="0.28" />
+      <stop offset="65%" stop-color="#ffffff" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#a1a1aa" stop-opacity="0" />
+    </linearGradient>
   </defs>
   <style>
-    @keyframes diamondPulse {
-      0%, 100% { opacity: 0.75; transform: scale(0.95); }
-      50% { opacity: 1; transform: scale(1.15); }
+    @keyframes swirlLeft {
+      0%, 100% { transform: translateX(-24px); opacity: 0.7; }
+      50% { transform: translateX(24px); opacity: 1; }
     }
-    .core {
-      transform-origin: 420px 14px;
-      animation: diamondPulse 3s ease-in-out infinite;
+    @keyframes swirlRight {
+      0%, 100% { transform: translateX(24px); opacity: 0.6; }
+      50% { transform: translateX(-24px); opacity: 0.95; }
+    }
+    @keyframes pulseDot {
+      0%, 100% { transform: scale(0.9); opacity: 0.65; }
+      50% { transform: scale(1.15); opacity: 1; }
+    }
+    .ribbon-a {
+      animation: swirlLeft 6s ease-in-out infinite;
+    }
+    .ribbon-b {
+      animation: swirlRight 7.5s ease-in-out infinite;
+    }
+    .center-node {
+      transform-origin: 420px 22px;
+      animation: pulseDot 4s ease-in-out infinite;
     }
   </style>
-  <line x1="20" y1="14" x2="820" y2="14" stroke="url(#beam)" stroke-width="1.2" />
-  <polygon class="core" points="420,7 427,14 420,21 413,14" fill="#ffffff" filter="url(#glow)" />
+  <path class="ribbon-a" d="M20,22 C160,6 280,38 420,22 C560,6 680,38 820,22" stroke="url(#auraFlowA)" stroke-width="1.6" stroke-linecap="round" />
+  <path class="ribbon-b" d="M40,22 C180,38 300,6 420,22 C540,38 660,6 800,22" stroke="url(#auraFlowB)" stroke-width="1.2" stroke-linecap="round" />
+  <polygon class="center-node" points="420,17 425,22 420,27 415,22" fill="#ffffff" />
 </svg>

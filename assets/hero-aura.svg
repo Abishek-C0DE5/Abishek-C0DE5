@@ -1,45 +1,70 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="160" viewBox="0 0 840 160" fill="none">
   <defs>
+    <clipPath id="heroClip">
+      <rect x="1" y="1" width="838" height="158" rx="16" />
+    </clipPath>
     <radialGradient id="auraCenter" cx="50%" cy="50%" r="55%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22" />
-      <stop offset="45%" stop-color="#a1a1aa" stop-opacity="0.08" />
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.11" />
+      <stop offset="50%" stop-color="#a1a1aa" stop-opacity="0.04" />
       <stop offset="100%" stop-color="#050505" stop-opacity="0" />
     </radialGradient>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="40%" stop-color="#ffffff" stop-opacity="0.16" />
+      <stop offset="70%" stop-color="#a1a1aa" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#e4e4e7" stop-opacity="0.13" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
     <linearGradient id="borderGlow" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.55" />
-      <stop offset="50%" stop-color="#52525b" stop-opacity="0.2" />
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.55" />
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#3f3f46" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.35" />
     </linearGradient>
     <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#d4d4d8" />
+      <stop offset="0%" stop-color="#e4e4e7" />
       <stop offset="50%" stop-color="#ffffff" />
-      <stop offset="100%" stop-color="#d4d4d8" />
+      <stop offset="100%" stop-color="#e4e4e7" />
     </linearGradient>
-    <filter id="whiteGlow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="6" result="blur" />
+    <filter id="softTextGlow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="1.6" result="blur" />
+      <feComponentTransfer in="blur" result="dimBlur">
+        <feFuncA type="linear" slope="0.35" />
+      </feComponentTransfer>
       <feMerge>
-        <feMergeNode in="blur" />
+        <feMergeNode in="dimBlur" />
         <feMergeNode in="SourceGraphic" />
       </feMerge>
     </filter>
   </defs>
 
   <style>
-    @keyframes pulseAura {
-      0%, 100% { opacity: 0.7; transform: scale(1); }
-      50% { opacity: 1; transform: scale(1.03); }
+    @keyframes auraDrift1 {
+      0%, 100% { transform: translate(0px, 0px) scale(1); opacity: 0.75; }
+      50% { transform: translate(26px, -8px) scale(1.04); opacity: 1; }
+    }
+    @keyframes auraDrift2 {
+      0%, 100% { transform: translate(0px, 0px) scale(1); opacity: 0.65; }
+      50% { transform: translate(-28px, 8px) scale(1.05); opacity: 0.95; }
     }
     @keyframes shimmerLine {
-      0% { transform: translateX(-260px); opacity: 0; }
-      50% { opacity: 0.9; }
-      100% { transform: translateX(260px); opacity: 0; }
+      0% { transform: translateX(-220px); opacity: 0; }
+      50% { opacity: 0.55; }
+      100% { transform: translateX(220px); opacity: 0; }
     }
-    .aura-orb {
+    .wave1 {
       transform-origin: 420px 80px;
-      animation: pulseAura 4.5s ease-in-out infinite;
+      animation: auraDrift1 8s ease-in-out infinite;
+    }
+    .wave2 {
+      transform-origin: 420px 80px;
+      animation: auraDrift2 10s ease-in-out infinite;
     }
     .shimmer {
-      animation: shimmerLine 4s ease-in-out infinite;
+      animation: shimmerLine 5s ease-in-out infinite;
     }
     .title {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
@@ -67,13 +92,18 @@
     }
   </style>
 
-  <rect x="1" y="1" width="838" height="158" rx="16" fill="#050505" stroke="url(#borderGlow)" stroke-width="1.2" />
-  <ellipse class="aura-orb" cx="420" cy="80" rx="340" ry="70" fill="url(#auraCenter)" />
+  <rect x="1" y="1" width="838" height="158" rx="16" fill="#050505" stroke="url(#borderGlow)" stroke-width="1" />
 
-  <line x1="220" y1="24" x2="620" y2="24" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1" />
-  <line class="shimmer" x1="360" y1="24" x2="480" y2="24" stroke="#ffffff" stroke-width="1.6" />
+  <g clip-path="url(#heroClip)">
+    <ellipse cx="420" cy="80" rx="340" ry="70" fill="url(#auraCenter)" />
+    <path class="wave1" d="M-60,130 C120,20 280,150 450,55 C610,-30 740,120 920,30 L920,180 L-60,180 Z" fill="url(#waveGrad1)" />
+    <path class="wave2" d="M-60,40 C140,140 310,-10 490,95 C650,180 780,20 920,105 L920,-20 L-60,-20 Z" fill="url(#waveGrad2)" />
+  </g>
 
-  <text x="420" y="74" class="title" filter="url(#whiteGlow)">ABISHEK SHRESTHA</text>
+  <line x1="240" y1="24" x2="600" y2="24" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1" />
+  <line class="shimmer" x1="370" y1="24" x2="470" y2="24" stroke="#ffffff" stroke-width="1.2" />
+
+  <text x="420" y="74" class="title" filter="url(#softTextGlow)">ABISHEK SHRESTHA</text>
   <text x="420" y="104" class="sub">STUDENT  ·  NEPAL  ·  BUILDER</text>
   <text x="420" y="132" class="tag">Exploring AI/ML, automation, and software development — learning by building.</text>
 </svg>

@@ -1,30 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="206" viewBox="0 0 840 206" fill="none">
   <defs>
+    <clipPath id="skillsClip">
+      <rect x="1" y="1" width="838" height="204" rx="16" />
+    </clipPath>
     <radialGradient id="podAura" cx="50%" cy="42%" r="50%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.24" />
-      <stop offset="60%" stop-color="#ffffff" stop-opacity="0.06" />
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.1" />
+      <stop offset="65%" stop-color="#ffffff" stop-opacity="0.03" />
       <stop offset="100%" stop-color="#0a0a0a" stop-opacity="0" />
     </radialGradient>
+    <linearGradient id="skillsWave1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="skillsWave2" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#e4e4e7" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
     <linearGradient id="outerStroke" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.5" />
-      <stop offset="50%" stop-color="#3f3f46" stop-opacity="0.25" />
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.45" />
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.32" />
+      <stop offset="50%" stop-color="#3f3f46" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.3" />
     </linearGradient>
     <linearGradient id="podStroke" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.35" />
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.08" />
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.06" />
     </linearGradient>
-    <filter id="iconGlow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="3.5" result="blur" />
+    <filter id="subtleIconGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.2" result="blur" />
+      <feComponentTransfer in="blur" result="dimBlur">
+        <feFuncA type="linear" slope="0.28" />
+      </feComponentTransfer>
       <feMerge>
-        <feMergeNode in="blur" />
-        <feMergeNode in="SourceGraphic" />
-      </feMerge>
-    </filter>
-    <filter id="headGlow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="3" result="b" />
-      <feMerge>
-        <feMergeNode in="b" />
+        <feMergeNode in="dimBlur" />
         <feMergeNode in="SourceGraphic" />
       </feMerge>
     </filter>
@@ -32,12 +41,22 @@
 
   <style>
     @keyframes auraBreath {
-      0%, 100% { opacity: 0.65; }
-      50% { opacity: 1; }
+      0%, 100% { opacity: 0.6; }
+      50% { opacity: 0.95; }
+    }
+    @keyframes skillsFlow1 {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(26px, -8px); }
+    }
+    @keyframes skillsFlow2 {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(-26px, 8px); }
     }
     .aura-glow {
-      animation: auraBreath 4s ease-in-out infinite;
+      animation: auraBreath 4.5s ease-in-out infinite;
     }
+    .s-wave1 { animation: skillsFlow1 9s ease-in-out infinite; }
+    .s-wave2 { animation: skillsFlow2 11s ease-in-out infinite; }
     .kicker {
       font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
       font-size: 12px;
@@ -55,46 +74,51 @@
     }
   </style>
 
-  <rect x="1" y="1" width="838" height="204" rx="16" fill="#060606" stroke="url(#outerStroke)" stroke-width="1.2" />
-  <text x="36" y="38" class="kicker" filter="url(#headGlow)">02 // SKILLS</text>
+  <rect x="1" y="1" width="838" height="204" rx="16" fill="#060606" stroke="url(#outerStroke)" stroke-width="1" />
+  <g clip-path="url(#skillsClip)">
+    <path class="s-wave1" d="M-50,175 C130,80 310,205 500,105 C670,15 780,145 910,70 L910,220 L-50,220 Z" fill="url(#skillsWave1)" />
+    <path class="s-wave2" d="M-50,45 C140,145 330,10 520,105 C690,190 800,60 910,120 L910,-20 L-50,-20 Z" fill="url(#skillsWave2)" />
+  </g>
+
+  <text x="36" y="38" class="kicker">02 // SKILLS</text>
   <line x1="36" y1="52" x2="804" y2="52" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1" />
 
   <!-- Pod 1: Python -->
-  <rect x="36" y="68" width="142" height="116" rx="12" fill="#0c0c0c" stroke="url(#podStroke)" stroke-width="1" />
-  <circle class="aura-glow" cx="107" cy="112" r="44" fill="url(#podAura)" />
-  <g transform="translate(83, 84) scale(2.0)" filter="url(#iconGlow)">
+  <rect x="36" y="68" width="142" height="116" rx="12" fill="#0a0a0a" fill-opacity="0.88" stroke="url(#podStroke)" stroke-width="1" />
+  <circle class="aura-glow" cx="107" cy="112" r="40" fill="url(#podAura)" />
+  <g transform="translate(83, 84) scale(2.0)" filter="url(#subtleIconGlow)">
     <path fill="#ffffff" d="M11.858 0c-.978.005-1.913.088-2.736.234C6.7.662 6.26 1.558 6.26 3.21v2.182h5.725v.727H4.111c-1.664 0-3.121 1-3.577 2.903c-.526 2.181-.549 3.542 0 5.82c.407 1.694 1.379 2.902 3.043 2.902h1.969v-2.616c0-1.89 1.635-3.557 3.576-3.557h5.72c1.591 0 2.862-1.31 2.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18 18 0 0 0 11.858 0M8.762 1.755c.591 0 1.074.491 1.074 1.095c0 .601-.483 1.087-1.074 1.087A1.08 1.08 0 0 1 7.688 2.85c0-.604.48-1.095 1.074-1.095m9.656 4.364v2.543c0 1.971-1.671 3.63-3.577 3.63H9.122c-1.566 0-2.862 1.34-2.862 2.91v5.452c0 1.551 1.349 2.464 2.862 2.91c1.813.532 3.55.628 5.72 0c1.44-.418 2.862-1.258 2.862-2.91V18.47h-5.719v-.727h8.582c1.664 0 2.284-1.16 2.862-2.903c.598-1.793.573-3.518 0-5.819c-.41-1.656-1.196-2.903-2.862-2.903zm-3.216 13.807a1.08 1.08 0 0 1 1.074 1.088c0 .604-.48 1.094-1.074 1.094c-.592 0-1.075-.49-1.075-1.094c0-.601.483-1.088 1.075-1.088"/>
   </g>
   <text x="107" y="164" class="label">Python</text>
 
   <!-- Pod 2: Agentic Coding -->
-  <rect x="192" y="68" width="142" height="116" rx="12" fill="#0c0c0c" stroke="url(#podStroke)" stroke-width="1" />
-  <circle class="aura-glow" cx="263" cy="112" r="44" fill="url(#podAura)" />
-  <g transform="translate(239, 84) scale(2.0)" filter="url(#iconGlow)">
+  <rect x="192" y="68" width="142" height="116" rx="12" fill="#0a0a0a" fill-opacity="0.88" stroke="url(#podStroke)" stroke-width="1" />
+  <circle class="aura-glow" cx="263" cy="112" r="40" fill="url(#podAura)" />
+  <g transform="translate(239, 84) scale(2.0)" filter="url(#subtleIconGlow)">
     <path fill="#ffffff" d="M12 .04a1.743 1.743 0 0 0-.537 3.401l-.631 2.579H2.456A2.456 2.456 0 0 0 0 8.476v13.029a2.456 2.456 0 0 0 2.456 2.456h19.088c1.356 0 2.456-1.1 2.456-2.456V8.476c0-1.356-1.1-2.456-2.456-2.456h-8.403l-.616-2.575A1.743 1.743 0 0 0 11.999.04zM3.933 7.881h16.136c1.101 0 1.994.893 1.994 1.994v10.117a1.994 1.994 0 0 1-1.994 1.994H3.933a1.994 1.994 0 0 1-1.994-1.994V9.875c0-1.101.893-1.994 1.994-1.994m3.254 2.312a4.575 4.575 0 1 0 0 9.15a4.575 4.575 0 0 0 0-9.15m9.743 0a4.575 4.575 0 1 0 0 9.15a4.575 4.575 0 0 0 0-9.15m-9.743 1.07a3.506 3.506 0 1 1 0 7.011a3.506 3.506 0 0 1 0-7.011m9.743 0a3.506 3.506 0 1 1 0 7.011a3.506 3.506 0 0 1 0-7.011m-9.743 1.663a1.843 1.843 0 1 0 0 3.686a1.843 1.843 0 0 0 0-3.686m9.743 0a1.843 1.843 0 1 0 0 3.686a1.843 1.843 0 0 0 0-3.686m-6.927 6.5v2.159h.706v-2.159zm1.077 0v2.159h.705v-2.159zm1.076 0v2.159h.706v-2.159zm1.077 0v2.159h.706v-2.159zm1.077.03v2.1a1.08 1.08 0 0 0 .829-1.049v-.001c0-.51-.354-.937-.829-1.05m-4.678.028a1.08 1.08 0 0 0-.731 1.021v.001c0 .474.306.876.731 1.021z"/>
   </g>
   <text x="263" y="164" class="label">Agentic Coding</text>
 
   <!-- Pod 3: Supabase -->
-  <rect x="348" y="68" width="144" height="116" rx="12" fill="#0c0c0c" stroke="url(#podStroke)" stroke-width="1" />
-  <circle class="aura-glow" cx="420" cy="112" r="44" fill="url(#podAura)" />
-  <g transform="translate(396, 84) scale(2.0)" filter="url(#iconGlow)">
+  <rect x="348" y="68" width="144" height="116" rx="12" fill="#0a0a0a" fill-opacity="0.88" stroke="url(#podStroke)" stroke-width="1" />
+  <circle class="aura-glow" cx="420" cy="112" r="40" fill="url(#podAura)" />
+  <g transform="translate(396, 84) scale(2.0)" filter="url(#subtleIconGlow)">
     <path fill="#ffffff" d="M11.9 1.036c-.015-.986-1.26-1.41-1.874-.637L.764 12.05C-.33 13.427.65 15.455 2.409 15.455h9.579l.113 7.51c.014.985 1.259 1.408 1.873.636l9.262-11.653c1.093-1.375.113-3.403-1.645-3.403h-9.642z"/>
   </g>
   <text x="420" y="164" class="label">Supabase</text>
 
   <!-- Pod 4: Vercel -->
-  <rect x="506" y="68" width="142" height="116" rx="12" fill="#0c0c0c" stroke="url(#podStroke)" stroke-width="1" />
-  <circle class="aura-glow" cx="577" cy="112" r="44" fill="url(#podAura)" />
-  <g transform="translate(553, 84) scale(2.0)" filter="url(#iconGlow)">
+  <rect x="506" y="68" width="142" height="116" rx="12" fill="#0a0a0a" fill-opacity="0.88" stroke="url(#podStroke)" stroke-width="1" />
+  <circle class="aura-glow" cx="577" cy="112" r="40" fill="url(#podAura)" />
+  <g transform="translate(553, 84) scale(2.0)" filter="url(#subtleIconGlow)">
     <path fill="#ffffff" d="m12 1.608l12 20.784H0Z"/>
   </g>
   <text x="577" y="164" class="label">Vercel</text>
 
   <!-- Pod 5: Canva -->
-  <rect x="662" y="68" width="142" height="116" rx="12" fill="#0c0c0c" stroke="url(#podStroke)" stroke-width="1" />
-  <circle class="aura-glow" cx="733" cy="112" r="44" fill="url(#podAura)" />
-  <g transform="translate(709, 84) scale(2.0)" filter="url(#iconGlow)">
+  <rect x="662" y="68" width="142" height="116" rx="12" fill="#0a0a0a" fill-opacity="0.88" stroke="url(#podStroke)" stroke-width="1" />
+  <circle class="aura-glow" cx="733" cy="112" r="40" fill="url(#podAura)" />
+  <g transform="translate(709, 84) scale(2.0)" filter="url(#subtleIconGlow)">
     <path fill="#ffffff" d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12s12-5.373 12-12S18.627 0 12 0M6.962 7.68c.754 0 1.337.549 1.405 1.2c.069.583-.171 1.097-.822 1.406c-.343.171-.48.172-.549.069c-.034-.069 0-.137.069-.206c.617-.514.617-.926.548-1.508c-.034-.378-.308-.618-.583-.618c-1.2 0-2.914 2.674-2.674 4.629c.103.754.549 1.646 1.509 1.646c.308 0 .65-.103.96-.24c.5-.264.799-.47 1.097-.8c-.073-.885.704-2.046 1.851-2.046c.515 0 .926.205.96.583c.068.514-.377.582-.514.582s-.378-.034-.378-.17c-.034-.138.309-.07.275-.378c-.035-.206-.24-.274-.446-.274c-.72 0-1.131.994-1.029 1.611c.035.275.172.549.447.549c.205 0 .514-.31.617-.755c.068-.308.343-.514.583-.514c.102 0 .17.034.205.171v.138c-.034.137-.137.548-.102.651c0 .069.034.171.17.171c.092 0 .436-.18.777-.459c.117-.59.253-1.298.253-1.357c.034-.24.137-.48.617-.48c.103 0 .171.034.205.171v.138l-.136.617c.445-.583 1.097-.994 1.508-.994c.172 0 .309.102.309.274c0 .103 0 .274-.069.446c-.137.377-.309.96-.412 1.474c0 .137.035.274.207.274s.685-.206 1.096-.754l.007-.004c-.002-.068-.007-.134-.007-.202c0-.411.035-.754.104-.994c.068-.274.411-.514.617-.514c.103 0 .205.069.205.171c0 .035 0 .103-.034.137c-.137.446-.24.857-.24 1.269c0 .24.034.582.102.788c0 .034.035.069.07.069c.068 0 .548-.445.89-1.028c-.308-.206-.48-.549-.48-.96c0-.72.446-1.097.858-1.097c.343 0 .617.24.617.72c0 .308-.103.65-.274.96h.102a.77.77 0 0 0 .584-.24a.3.3 0 0 1 .134-.117c.335-.425.83-.74 1.41-.74c.48 0 .924.205.959.582c.068.515-.378.618-.515.618l-.002-.002c-.138 0-.377-.035-.377-.172s.309-.068.274-.376c-.034-.206-.24-.275-.446-.275c-.686 0-1.13.891-1.028 1.611c.034.275.171.583.445.583c.206 0 .515-.308.652-.754c.068-.274.343-.514.583-.514c.103 0 .17.034.205.171c0 .069 0 .206-.137.652c-.17.308-.171.48-.137.617c.034.274.171.48.309.583c.034.034.068.102.068.102c0 .069-.034.138-.137.138c-.034 0-.068 0-.103-.035c-.514-.205-.72-.548-.789-.891c-.205.24-.445.377-.72.377c-.445 0-.89-.411-.96-.926a1.6 1.6 0 0 1 .075-.649c-.203.13-.422.203-.623.203h-.17c-.447.652-.927 1.098-1.27 1.303a.9.9 0 0 1-.377.104c-.068 0-.171-.035-.205-.104c-.095-.152-.156-.392-.193-.667c-.481.527-1.145.805-1.453.805c-.343 0-.548-.206-.582-.55v-.376c.102-.754.377-1.2.377-1.337a.074.074 0 0 0-.069-.07c-.24 0-1.028.824-1.166 1.373l-.103.445c-.068.309-.377.515-.582.515c-.103 0-.172-.035-.206-.172v-.137l.046-.233c-.435.31-.87.508-1.075.508c-.308 0-.48-.172-.514-.412c-.206.274-.445.412-.754.412c-.352 0-.696-.24-.862-.593c-.244.275-.523.553-.852.764c-.48.309-1.028.549-1.68.549c-.582 0-1.097-.309-1.371-.583c-.412-.377-.651-.96-.686-1.509c-.205-1.68.823-3.84 2.4-4.8c.378-.205.755-.343 1.132-.343m9.77 3.291c-.104 0-.172.172-.172.343c0 .274.137.583.309.755a1.7 1.7 0 0 0 .102-.583c0-.343-.137-.515-.24-.515z"/>
   </g>
   <text x="733" y="164" class="label">Canva</text>
