@@ -1,9 +1,5 @@
 <div align="center">
 
-<img src="./assets/prail-aura.jpg" alt="Abishek Shrestha — Black and White Aura" width="100%" />
-
-<img src="./assets/divider-aura.svg" alt="Aura divider" width="100%" />
-
 <img src="./assets/hero-aura.svg" alt="Abishek Shrestha — Student, Nepal, Builder" width="100%" />
 
 <p>
